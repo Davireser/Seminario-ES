@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Dia - Sistema de Tarefas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>Meu Dia</h1>
+                <p class="subtitle">Organize suas tarefas e aumente sua produtividade</p>
+            </div>
+        </header>
+
+        <main>
+            <section class="input-section">
+                <div class="input-group">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        class="task-input" 
+                        placeholder="Adicionar uma nova tarefa..."
+                        autocomplete="off"
+                    >
+                    <button id="addBtn" class="btn-add">+ Adicionar</button>
+                </div>
+            </section>
+
+            <section class="filters">
+                <button class="filter-btn active" data-filter="all">Todas (0)</button>
+                <button class="filter-btn" data-filter="pending">Pendentes (0)</button>
+                <button class="filter-btn" data-filter="completed">Concluídas (0)</button>
+            </section>
+
+            <section class="tasks-section">
+                <ul id="taskList" class="task-list">
+                    <!-- Tarefas serão inseridas aqui via JavaScript -->
+                </ul>
+                <div id="emptyState" class="empty-state">
+                    <p>Nenhuma tarefa por aqui! 😊</p>
+                    <p class="small">Adicione uma tarefa acima para começar.</p>
+                </div>
+            </section>
+
+            <section class="stats">
+                <div class="stat-item">
+                    <span class="stat-label">Total de Tarefas</span>
+                    <span class="stat-value" id="totalCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Concluídas</span>
+                    <span class="stat-value" id="completedCount">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Progresso</span>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="actions">
+                <button id="clearBtn" class="btn-secondary">Limpar Concluídas</button>
+                <button id="deleteAllBtn" class="btn-danger">Deletar Tudo</button>
+            </section>
+        </main>
+
+        <footer>
+            <p>Sistema de Tarefas © 2025 | Desenvolvido com ❤️</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
